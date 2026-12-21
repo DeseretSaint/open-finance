@@ -1,5 +1,8 @@
 # Open Finance
 
+
+> **Work in progress — early build.** This is an active personal project, not a finished product: features are still landing and the data schema may change between versions. Issues and ideas are welcome.
+
 **Self-hosted, open-source personal finance.** Your accounts, budgets, and
 reports live in a SQLite file on *your* machine or phone — no cloud, no
 middleman, no accounts with us.
