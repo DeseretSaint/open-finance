@@ -81,7 +81,7 @@ export const USER_ONLY_ROUTES: string[] = [
  * cap-only scopes that the Settings UI grants but are not yet wired to an agent
  * API. `settings:write` is exactly that: a user can grant it to a token, but
  * there is no `/api/settings` agent route, so it intentionally routes nothing
- * (see the Needs Keaton queue — implement a real subset API or drop the scope).
+ * (see the owner queue — implement a real subset API or drop the scope).
  */
 const CAP_ONLY_SCOPES = new Set<string>(["settings:write"]);
 
