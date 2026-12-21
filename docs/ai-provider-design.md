@@ -1,6 +1,6 @@
 # User-Configured AI Provider (BYOA) — Design Doc
 
-Status: DRAFT for Keaton's review. Backend/security surface is otherwise resolved
+Status: DRAFT for owner review. Backend/security surface is otherwise resolved
 (see ledger). This doc specifies how the app lets the user pick their own
 categorization/insight AI provider with **no hardcoded vendor** and a
 **local/OSS-first default** — the open alternative to the current BYOA-MCP path.
@@ -56,7 +56,7 @@ Add a user-scoped provider config (parity with how Plaid tokens are stored):
     parses a category name back; it does not assume a specific vendor schema.
 - **Dependency:** storing this needs a server settings store. The `/api/settings`
   route + `settings:write` wiring is currently **unrouted** (queued under
-  "Needs Keaton", run 20/31). This doc's implementation is BLOCKED on that
+  "Needs owner", run 20/31). This doc's implementation is BLOCKED on that
   decision — either (a) add the `ai_provider` column to `user_settings` + a scoped
   `/api/settings` subset route, or (b) extend `agent_prefs` to carry the provider
   config. Recommend (a) so the key lives beside other secrets.
@@ -91,7 +91,7 @@ txn)`, so:
 - Local-first: the default experience requires no cloud account; the hosted-key
   mode is an explicit opt-in the user enables.
 
-## 6. Out of scope (Keaton decisions)
+## 6. Out of scope (owner decisions)
 
 - Whether to keep **both** the MCP/BYOA path and the direct-provider path, or
   consolidate.
